@@ -1,0 +1,7 @@
+name = "ephemeral-dashboard"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "DASHBOARD_DATA"
+id = "9a7a41ba74924f62932a4fc3e71a3ebf"
